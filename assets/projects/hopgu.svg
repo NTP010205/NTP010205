@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="186" viewBox="0 0 390 186">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071836"/><stop offset="1" stop-color="#0b111d"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#1d4ed8"/><stop offset=".32" stop-color="#93c5fd"/>
+    <stop offset=".52" stop-color="#22d3ee" stop-opacity=".88"/><stop offset=".76" stop-color="#2563eb"/><stop offset="1" stop-color="#1d4ed8"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1d4ed8" stop-opacity="0"/>
+    <stop offset=".25" stop-color="#2563eb"/>
+    <stop offset=".5" stop-color="#22d3ee"/>
+    <stop offset=".75" stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1">
+    <stop offset="0" stop-color="#e0f2fe" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#bae6fd" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="2" y="2" width="386" height="182" rx="14"/></clipPath>
+</defs>
+<style>
+  .t    { font:700 16.8px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
+  .r    { font:600 10.8px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#38bdf8 }
+  .d    { font:400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#cbd5e1 }
+  .pill { font:700 10.4px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace }
+  .go   { font:700 17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#38bdf8; animation:bob 2s ease-in-out infinite }
+  @keyframes bob { 0%,100% {transform:translate(0,0)} 50% {transform:translate(3px,-3px)} }
+  .in { animation: in .5s ease-out }
+  @keyframes in { from { opacity:.86; transform:translateY(4px) } to { opacity:1; transform:translateY(0) } }
+</style>
+<rect x="2" y="2" width="386" height="182" rx="14" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+  <rect x="36" y="2" width="318" height="2.5" fill="url(#topBar)"/>
+  <circle cx="349" cy="83" r="1.5" fill="#93c5fd"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="2.5s" begin="-1.8s" repeatCount="indefinite"/></circle><circle cx="245" cy="104" r="1.2" fill="#38bdf8"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="2.1s" begin="-1.1s" repeatCount="indefinite"/></circle><circle cx="230" cy="74" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="4.5s" begin="-1.7s" repeatCount="indefinite"/></circle><circle cx="313" cy="104" r="1.2" fill="#38bdf8"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="3.2s" begin="-1.1s" repeatCount="indefinite"/></circle><circle cx="299" cy="71" r="1.9" fill="#22d3ee"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="2.9s" begin="-1.5s" repeatCount="indefinite"/></circle><circle cx="374" cy="49" r="0.9" fill="#ffffff"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="2.6s" begin="-0.4s" repeatCount="indefinite"/></circle><circle cx="265" cy="115" r="1.2" fill="#38bdf8"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="3.4s" begin="-0.6s" repeatCount="indefinite"/></circle><circle cx="338" cy="43" r="1.2" fill="#38bdf8"><animate attributeName="opacity" values="0.14;0.95;0.14" dur="2.3s" begin="-1.3s" repeatCount="indefinite"/></circle>
+  <rect x="-240" y="0" width="150" height="186" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-240;650" dur="5.2s" begin="0.00s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<g class="in">
+  <!-- Rounded Squircle Icon Badge -->
+  <rect x="24" y="28" width="46" height="46" rx="13" fill="none" stroke="#22d3ee" stroke-width="1.5">
+    <animate attributeName="opacity" values=".75;0;.75" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="24" y="28" width="46" height="46" rx="13" fill="#1d4ed8" fill-opacity=".34" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.4"/>
+  <text x="47" y="59" text-anchor="middle" font-size="22">🛍️</text>
+  <text x="82" y="48" class="t">Hợp Gu V2</text>
+  <text x="82" y="67" class="r">NTP010205/Hopgu</text>
+  <text x="368" y="38" text-anchor="end" class="go">↗</text>
+</g>
+<g class="in" style="animation-delay:.22s"><text x="24" y="108" class="d">Multimodal e-commerce product discovery</text><text x="24" y="127" class="d">with Multilingual-E5, CLIP &amp; Ollama</text></g>
+<g class="in" style="animation-delay:.4s"><rect x="24" y="146" width="62" height="22" rx="11" fill="#1d4ed8" stroke="#38bdf8" stroke-opacity=".3" stroke-width="1"/><text x="55" y="161" text-anchor="middle" class="pill" fill="#ffffff">Python</text><rect x="94" y="146" width="83" height="22" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity=".3" stroke-width="1"/><text x="136" y="161" text-anchor="middle" class="pill" fill="#ffffff">CLIP + E5</text><rect x="185" y="146" width="83" height="22" rx="11" fill="#0f3577" stroke="#38bdf8" stroke-opacity=".3" stroke-width="1"/><text x="226" y="161" text-anchor="middle" class="pill" fill="#dbeafe">Streamlit</text></g>
+<circle cx="366" cy="157" r="3.5" fill="#2dd4bf">
+  <animate attributeName="opacity" values=".3;1;.3" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+</circle>
+<rect x="2" y="2" width="386" height="182" rx="14" fill="none" stroke="url(#border)" stroke-width="2"/>
+</svg>

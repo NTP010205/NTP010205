@@ -1,0 +1,46 @@
+name: Daily streak
+
+on:
+  schedule:
+    - cron: "25 2 * * *"   # 09:25 UTC+7
+    - cron: "40 12 * * *"  # 19:40 UTC+7 (backup)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-streak
+  cancel-in-progress: false
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Commit once per day
+        env:
+          TZ: Asia/Ho_Chi_Minh
+        run: |
+          today=$(date +%F)
+          log=.github/streak.log
+
+          if [ -f "$log" ] && grep -q "^$today" "$log"; then
+            echo "Already committed for $today, nothing to do."
+            exit 0
+          fi
+
+          echo "$today $(date +%T)" >> "$log"
+
+          git config user.name "NTP010205"
+          git config user.email "239919052+NTP010205@users.noreply.github.com"
+          git add "$log"
+          git commit -m "chore: daily log $today"
+
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1

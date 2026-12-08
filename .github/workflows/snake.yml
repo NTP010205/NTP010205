@@ -1,0 +1,57 @@
+name: Generate profile animations
+
+on:
+  schedule:
+    # Off-peak schedule (UTC+7: 09:45, 14:15, 19:15)
+    - cron: "45 2 * * *"
+    - cron: "15 7 * * *"
+    - cron: "15 12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Blue Snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#1d4ed8&color_dots=#ebedf0,#bfdbfe,#60a5fa,#2563eb,#1d4ed8
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#161b22,#0c2d6b,#1e40af,#2563eb,#38bdf8
+
+      - name: Generate 3D Blue Contribution Landscape
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-contrib.json
+
+      - name: Collect outputs
+        run: |
+          mkdir -p out
+          cp -r dist/. out/
+          cp profile-3d-contrib/*.svg out/ 2>/dev/null || echo "3D calendar was not generated"
+
+      - name: Generate self-hosted Blue Sapphire analytics cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/gen_stats.py out
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

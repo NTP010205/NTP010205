@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="690" height="350" viewBox="0 0 690 350">
+<defs>
+  <linearGradient id="ideBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071326"/><stop offset="1" stop-color="#0b111d"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#1d4ed8"/><stop offset=".32" stop-color="#93c5fd"/>
+    <stop offset=".52" stop-color="#22d3ee" stop-opacity=".88"/><stop offset=".76" stop-color="#2563eb"/><stop offset="1" stop-color="#1d4ed8"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1">
+    <stop offset="0" stop-color="#e0f2fe" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#bae6fd" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="win"><rect x="2" y="2" width="686" height="346" rx="14"/></clipPath>
+  <clipPath id="l0"><rect x="52" y="53" width="0" height="20"><animate attributeName="width" values="0;0;200;200" keyTimes="0;0.0053;0.0295;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l1"><rect x="52" y="73" width="0" height="20"><animate attributeName="width" values="0;0;208;208" keyTimes="0;0.0361;0.0610;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l2"><rect x="52" y="93" width="0" height="20"><animate attributeName="width" values="0;0;296;296" keyTimes="0;0.0677;0.1006;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l3"><rect x="52" y="113" width="0" height="20"><animate attributeName="width" values="0;0;480;480" keyTimes="0;0.1073;0.1571;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l4"><rect x="52" y="133" width="0" height="20"><animate attributeName="width" values="0;0;552;552" keyTimes="0;0.1637;0.2201;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l5"><rect x="52" y="153" width="0" height="20"><animate attributeName="width" values="0;0;560;560" keyTimes="0;0.2268;0.2839;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l6"><rect x="52" y="173" width="0" height="20"><animate attributeName="width" values="0;0;440;440" keyTimes="0;0.2906;0.3367;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l8"><rect x="52" y="213" width="0" height="20"><animate attributeName="width" values="0;0;200;200" keyTimes="0;0.3434;0.3675;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l9"><rect x="52" y="233" width="0" height="20"><animate attributeName="width" values="0;0;520;520" keyTimes="0;0.3742;0.4277;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l11"><rect x="52" y="273" width="0" height="20"><animate attributeName="width" values="0;0;272;272" keyTimes="0;0.4343;0.4651;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l12"><rect x="52" y="293" width="0" height="20"><animate attributeName="width" values="0;0;384;384" keyTimes="0;0.4884;0.4917;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="l13"><rect x="52" y="313" width="0" height="20"><animate attributeName="width" values="0;0;84;84" keyTimes="0;0.4984;0.5093;1" dur="15.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>
+  .code  { font:500 12.6px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; white-space:pre }
+  .ln    { font:500 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#335384 }
+  .tab   { font:600 11.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#dbeafe }
+  .path  { font:500 11px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#64748b }
+  .live  { font:700 10px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#2dd4bf; letter-spacing:1px }
+</style>
+<rect x="2" y="2" width="686" height="346" rx="14" fill="url(#ideBg)"/>
+<g clip-path="url(#win)">
+  <!-- Modern IDE Header & Active Sapphire Tab -->
+  <rect x="0" y="0" width="690" height="40" fill="#050d1c"/>
+  <rect x="82" y="6" width="164" height="34" rx="8" fill="#071326"/>
+  <rect x="82" y="6" width="164" height="2.5" rx="1.2" fill="#38bdf8"/>
+  <rect x="0" y="40" width="690" height="1" fill="#17315c"/>
+  <!-- Gutter background -->
+  <rect x="0" y="41" width="48" height="309" fill="#050e1f" opacity=".65"/>
+  <line x1="48" y1="41" x2="48" y2="350" stroke="#142b52" stroke-width="1"/>
+  <rect x="-220" y="41" width="160" height="309" fill="url(#shine)" transform="skewX(-18)">
+    <animate attributeName="x" values="-220;960" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<circle cx="22" cy="20" r="5" fill="#1e3a8a" stroke="#38bdf8" stroke-width="1"/>
+<circle cx="38" cy="20" r="5" fill="#1d4ed8" stroke="#93c5fd" stroke-width="1"/>
+<circle cx="54" cy="20" r="5" fill="#0284c7" stroke="#22d3ee" stroke-width="1"/>
+<text x="164" y="26" text-anchor="middle" class="tab">🐍 ntp_profile.py</text>
+<text x="264" y="26" class="path">~/vlu-fit/NTP010205 — Python 3.11</text>
+<circle cx="628" cy="20" r="3.5" fill="#2dd4bf">
+  <animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/>
+</circle>
+<text x="638" y="23.5" class="live">READY</text>
+<text x="38" y="68" text-anchor="end" class="ln">01</text><text x="38" y="88" text-anchor="end" class="ln">02</text><text x="38" y="108" text-anchor="end" class="ln">03</text><text x="38" y="128" text-anchor="end" class="ln">04</text><text x="38" y="148" text-anchor="end" class="ln">05</text><text x="38" y="168" text-anchor="end" class="ln">06</text><text x="38" y="188" text-anchor="end" class="ln">07</text><text x="38" y="208" text-anchor="end" class="ln">08</text><text x="38" y="228" text-anchor="end" class="ln">09</text><text x="38" y="248" text-anchor="end" class="ln">10</text><text x="38" y="268" text-anchor="end" class="ln">11</text><text x="38" y="288" text-anchor="end" class="ln">12</text><text x="38" y="308" text-anchor="end" class="ln">13</text><text x="38" y="328" text-anchor="end" class="ln">14</text>
+<g>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.9333;0.9733;1" dur="15.0s" repeatCount="indefinite"/>
+  <text x="56" y="68" class="code" clip-path="url(#l0)"><tspan fill="#38bdf8">class </tspan><tspan fill="#93c5fd">NguyenThanhPhat</tspan><tspan fill="#cbd5e1">:</tspan></text><text x="56" y="88" class="code" clip-path="url(#l1)"><tspan fill="#38bdf8">    def </tspan><tspan fill="#93c5fd">__init__</tspan><tspan fill="#cbd5e1">(</tspan><tspan fill="#22d3ee">self</tspan><tspan fill="#cbd5e1">):</tspan></text><text x="56" y="108" class="code" clip-path="url(#l2)"><tspan fill="#22d3ee">        self</tspan><tspan fill="#e2e8f0">.handle  = </tspan><tspan fill="#7dd3fc">"NTP010205"</tspan></text><text x="56" y="128" class="code" clip-path="url(#l3)"><tspan fill="#22d3ee">        self</tspan><tspan fill="#e2e8f0">.school  = </tspan><tspan fill="#7dd3fc">"Van Lang University · FIT (HCMC)"</tspan></text><text x="56" y="148" class="code" clip-path="url(#l4)"><tspan fill="#22d3ee">        self</tspan><tspan fill="#e2e8f0">.focus   = [</tspan><tspan fill="#7dd3fc">"Computer Vision"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#7dd3fc">"Multimodal AI"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#7dd3fc">"HPO"</tspan><tspan fill="#cbd5e1">]</tspan></text><text x="56" y="168" class="code" clip-path="url(#l5)"><tspan fill="#22d3ee">        self</tspan><tspan fill="#e2e8f0">.stack   = [</tspan><tspan fill="#7dd3fc">"Python"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#7dd3fc">"TypeScript"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#7dd3fc">"Next.js"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#7dd3fc">"Azure"</tspan><tspan fill="#cbd5e1">]</tspan></text><text x="56" y="188" class="code" clip-path="url(#l6)"><tspan fill="#22d3ee">        self</tspan><tspan fill="#e2e8f0">.motto   = </tspan><tspan fill="#7dd3fc">"Study · Training · Try Hard"</tspan></text><text x="56" y="228" class="code" clip-path="url(#l8)"><tspan fill="#38bdf8">    def </tspan><tspan fill="#93c5fd">mission</tspan><tspan fill="#cbd5e1">(</tspan><tspan fill="#22d3ee">self</tspan><tspan fill="#cbd5e1">):</tspan></text><text x="56" y="248" class="code" clip-path="url(#l9)"><tspan fill="#38bdf8">        return </tspan><tspan fill="#7dd3fc">"Build reproducible AI &amp; scalable cloud apps 🚀"</tspan></text><text x="56" y="288" class="code" clip-path="url(#l11)"><tspan fill="#38bdf8">&gt;&gt;&gt; </tspan><tspan fill="#93c5fd">NguyenThanhPhat</tspan><tspan fill="#cbd5e1">().</tspan><tspan fill="#93c5fd">mission</tspan><tspan fill="#cbd5e1">()</tspan></text><text x="56" y="308" class="code" clip-path="url(#l12)"><tspan fill="#2dd4bf">Build reproducible AI &amp; scalable cloud apps 🚀</tspan></text><text x="56" y="328" class="code" clip-path="url(#l13)"><tspan fill="#38bdf8">&gt;&gt;&gt; </tspan><tspan fill="#22d3ee">▋<animate attributeName="fill-opacity" values="1;0" dur="0.9s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+</g>
+<rect x="2" y="2" width="686" height="346" rx="14" fill="none" stroke="url(#border)" stroke-width="2"/>
+</svg>

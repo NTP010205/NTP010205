@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dist/
+out/
+profile-3d-contrib/
+.venv/
+preview_out/
