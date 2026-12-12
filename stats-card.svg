@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071836"/><stop offset="1" stop-color="#0b111d"/>
+  </linearGradient>
+  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#1d4ed8"/><stop offset=".32" stop-color="#93c5fd"/>
+    <stop offset=".52" stop-color="#22d3ee" stop-opacity=".88"/><stop offset=".76" stop-color="#2563eb"/><stop offset="1" stop-color="#1d4ed8"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#1d4ed8" stop-opacity="0"/>
+    <stop offset=".25" stop-color="#2563eb"/>
+    <stop offset=".5" stop-color="#22d3ee"/>
+    <stop offset=".75" stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="1" x2="1" y2="1">
+    <stop offset="0" stop-color="#e0f2fe" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#bae6fd" stop-opacity=".075"/>
+    <stop offset="1" stop-color="#e0f2fe" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#1d4ed8"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="2" y="2" width="396" height="191" rx="14"/></clipPath>
+</defs>
+<style>
+  .title { font:700 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#93c5fd }
+  .ic    { font:700 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#22d3ee }
+  .lbl   { font:600 12.4px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#cbd5e1 }
+  .val   { font:700 13px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#ffffff }
+  .grade { font:800 23px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill:#ffffff }
+  .sub   { font:600 9.5px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill:#7da2ce; letter-spacing:1px }
+</style>
+<rect x="2" y="2" width="396" height="191" rx="14" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+  <rect x="36" y="2" width="328" height="2.5" fill="url(#topBar)"/>
+  <rect x="-200" y="0" width="140" height="195" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-200;620" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<text x="24" y="34" class="title">Nguyễn Thành Phát's GitHub Stats</text>
+<line x1="24" y1="46" x2="244" y2="46" stroke="#2563eb" stroke-opacity=".28" stroke-width="1"/>
+<text x="24" y="70" class="ic">★</text><text x="44" y="70" class="lbl">Total Stars Earned:</text><text x="236" y="70" text-anchor="end" class="val">0</text><text x="24" y="94" class="ic">◷</text><text x="44" y="94" class="lbl">Total Commits:</text><text x="236" y="94" text-anchor="end" class="val">71</text><text x="24" y="118" class="ic">⎇</text><text x="44" y="118" class="lbl">Total PRs:</text><text x="236" y="118" text-anchor="end" class="val">4</text><text x="24" y="142" class="ic">◎</text><text x="44" y="142" class="lbl">Total Issues:</text><text x="236" y="142" text-anchor="end" class="val">0</text><text x="24" y="166" class="ic">▤</text><text x="44" y="166" class="lbl">Public Repositories:</text><text x="236" y="166" text-anchor="end" class="val">17</text>
+
+<!-- Animated Sapphire HUD Rank Ring -->
+<g transform="translate(322, 108)">
+  <circle cx="0" cy="0" r="38" fill="none" stroke="#1d4ed8" stroke-opacity=".28" stroke-width="7"/>
+  <circle cx="0" cy="0" r="38" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="238.8" stroke-dashoffset="162.4" transform="rotate(-90)">
+    <animate attributeName="stroke-dashoffset" from="238.8" to="162.4" dur="0.8s" fill="freeze"/>
+  </circle>
+  <circle cx="0" cy="0" r="45" fill="none" stroke="#22d3ee" stroke-opacity=".3" stroke-width="1.1" stroke-dasharray="4 5">
+    <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <text x="0" y="8" text-anchor="middle" class="grade">B-</text>
+  <text x="0" y="61" text-anchor="middle" class="sub">UPDATED 2026-12-12</text>
+</g>
+<rect x="2" y="2" width="396" height="191" rx="14" fill="none" stroke="url(#border)" stroke-width="2"/>
+</svg>
